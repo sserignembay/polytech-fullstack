@@ -2,11 +2,11 @@
 
 <a routerLink="/films/nouveau">Ajouter un film</a>
 
-@if (erreur) {
-  <p class="erreur">{{ erreur }}</p>
+@if (erreur()) {
+  <p class="erreur">{{ erreur() }}</p>
 }
 
-@for (film of films; track film.id) {
+@for (film of films(); track film.id) {
   <div [ngClass]="{ ancien: estAncien(film) }">
     <a [routerLink]="['/films', film.id]">{{ film.titre }}</a>
     <span> — {{ film.realisateur }}</span>
