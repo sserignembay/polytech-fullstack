@@ -1,1 +1,27 @@
-<p>film-detail works!</p>
+@if (erreur()) {
+  <p class="erreur">{{ erreur() }}</p>
+}
+
+@if (film(); as f) {
+  <h2 [ngClass]="{ ancien: estAncien() }">{{ f.titre }}</h2>
+  <p>Réalisateur : {{ f.realisateur }}</p>
+  <p>Date de sortie : {{ f.dateSortie | date:'dd/MM/yyyy' }}</p>
+  <p>Genre : {{ f.genre }}</p>
+
+  <h3>Acteurs</h3>
+  @if (f.acteurs && f.acteurs.length > 0) {
+    <ul>
+      @for (acteur of f.acteurs; track acteur.id) {
+        <li>{{ acteur.prenom }} {{ acteur.nom }}</li>
+      }
+    </ul>
+  } @else {
+    <p>Aucun acteur associé.</p>
+  }
+
+  <button (click)="supprimer()">Supprimer ce film</button>
+  <a [routerLink]="['/films', f.id, 'modifier']">Modifier</a>
+  <a routerLink="/films">Retour à la liste</a>
+} @else {
+  <p>Chargement...</p>
+}

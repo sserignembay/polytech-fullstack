@@ -1,0 +1,12 @@
+.ancien {
+  color: gray;
+  font-style: italic;
+}
+
+.erreur {
+  color: red;
+}
+
+button, a {
+  margin-right: 0.5rem;
+}
