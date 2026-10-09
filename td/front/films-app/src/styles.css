@@ -1,1 +1,21 @@
-/* You can add global styles to this file, and also import other style files */
+body {
+  font-family: Arial, sans-serif;
+  margin: 1rem;
+}
+
+nav {
+  margin-bottom: 1rem;
+  padding-bottom: 0.5rem;
+  border-bottom: 1px solid #ccc;
+}
+
+nav a {
+  margin-right: 1rem;
+  text-decoration: none;
+  font-weight: bold;
+  color: #333;
+}
+
+nav a.actif {
+  color: crimson;
+}
