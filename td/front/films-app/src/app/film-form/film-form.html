@@ -1,1 +1,35 @@
-<p>film-form works!</p>
+<h2>{{ estModification ? 'Modifier le film' : 'Nouveau film' }}</h2>
+
+@if (erreur()) {
+  <p class="erreur">{{ erreur() }}</p>
+}
+
+<form #f="ngForm" (ngSubmit)="enregistrer()">
+  <div>
+    <label>Titre</label>
+    <input name="titre" [(ngModel)]="film.titre" required minlength="1" />
+  </div>
+
+  <div>
+    <label>Réalisateur</label>
+    <input name="realisateur" [(ngModel)]="film.realisateur" required />
+  </div>
+
+  <div>
+    <label>Date de sortie</label>
+    <input name="dateSortie" type="date" [(ngModel)]="film.dateSortie" required />
+  </div>
+
+  <div>
+    <label>Genre</label>
+    <select name="genre" [(ngModel)]="film.genre" required>
+      <option value="">-- Choisir --</option>
+      @for (g of genres; track g) {
+        <option [value]="g">{{ g }}</option>
+      }
+    </select>
+  </div>
+
+  <button type="submit" [disabled]="f.invalid">Enregistrer</button>
+  <a routerLink="/films">Annuler</a>
+</form>

@@ -1,0 +1,22 @@
+form div {
+  margin-bottom: 0.5rem;
+}
+
+label {
+  display: block;
+  font-weight: bold;
+  margin-bottom: 0.25rem;
+}
+
+input, select {
+  padding: 0.25rem;
+  width: 300px;
+}
+
+.erreur {
+  color: red;
+}
+
+button, a {
+  margin-right: 0.5rem;
+}
