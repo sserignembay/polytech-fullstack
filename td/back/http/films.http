@@ -121,3 +121,12 @@ Content-Type: application/json
   "dateSortie": "1982-06-25",
   "genre": "SCIENCE_FICTION"
 }
+
+### Créer un acteur
+POST http://localhost:8080/acteurs
+Content-Type: application/json
+
+{
+  "nom": "DiCaprio",
+  "prenom": "Leonardo"
+}
