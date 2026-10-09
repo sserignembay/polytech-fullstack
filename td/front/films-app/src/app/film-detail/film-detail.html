@@ -12,16 +12,31 @@
   @if (f.acteurs && f.acteurs.length > 0) {
     <ul>
       @for (acteur of f.acteurs; track acteur.id) {
-        <li>{{ acteur.prenom }} {{ acteur.nom }}</li>
+        <li>
+          {{ acteur.prenom }} {{ acteur.nom }}
+          <button (click)="dissocier(acteur.id)">Retirer</button>
+        </li>
       }
     </ul>
   } @else {
     <p>Aucun acteur associé.</p>
   }
 
-  <button (click)="supprimer()">Supprimer ce film</button>
-  <a [routerLink]="['/films', f.id, 'modifier']">Modifier</a>
-  <a routerLink="/films">Retour à la liste</a>
+  <div>
+    <select [ngModel]="acteurSelectionne()" (ngModelChange)="acteurSelectionne.set($event)">
+      <option [ngValue]="null">-- Choisir un acteur --</option>
+      @for (a of acteursDisponibles(); track a.id) {
+        <option [ngValue]="a.id">{{ a.prenom }} {{ a.nom }}</option>
+      }
+    </select>
+    <button (click)="associer()">Associer</button>
+  </div>
+
+  <div>
+    <button (click)="supprimer()">Supprimer ce film</button>
+    <a [routerLink]="['/films', f.id, 'modifier']">Modifier</a>
+    <a routerLink="/films">Retour à la liste</a>
+  </div>
 } @else {
   <p>Chargement...</p>
 }
