@@ -2,11 +2,11 @@ import { Component, inject, signal } from '@angular/core';
 import { FilmService } from '../film.service';
 import { Film } from '../film.model';
 import { RouterLink } from '@angular/router';
-import { DatePipe, NgClass } from '@angular/common';
+import { FilmCard } from '../film-card/film-card';
 
 @Component({
   selector: 'app-film-list',
-  imports: [RouterLink, DatePipe, NgClass],
+  imports: [RouterLink, FilmCard],
   templateUrl: './film-list.html',
   styleUrl: './film-list.css'
 })
@@ -22,7 +22,10 @@ export class FilmList {
     });
   }
 
-  estAncien(film: Film): boolean {
-    return new Date(film.dateSortie).getFullYear() < 2000;
+  onSupprimer(film: Film) {
+    this.filmService.supprimer(film.id).subscribe({
+      next: () => this.films.update(list => list.filter(f => f.id !== film.id)),
+      error: () => this.erreur.set('Impossible de supprimer le film')
+    });
   }
 }

@@ -1,0 +1,9 @@
+.ancien {
+  color: gray;
+  font-style: italic;
+}
+
+button {
+  margin-left: 0.5rem;
+  cursor: pointer;
+}
