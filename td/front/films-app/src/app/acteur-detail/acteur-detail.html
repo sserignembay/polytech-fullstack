@@ -1,1 +1,24 @@
-<p>acteur-detail works!</p>
+@if (erreur()) {
+  <p class="erreur">{{ erreur() }}</p>
+}
+
+@if (acteur(); as a) {
+  <h2>{{ a.prenom }} {{ a.nom }}</h2>
+
+  <h3>Films</h3>
+  @if (films().length > 0) {
+    <ul>
+      @for (film of films(); track film.id) {
+        <li>
+          <a [routerLink]="['/films', film.id]">{{ film.titre }}</a>
+        </li>
+      }
+    </ul>
+  } @else {
+    <p>Aucun film associé.</p>
+  }
+
+  <a routerLink="/acteurs">Retour à la liste</a>
+} @else {
+  <p>Chargement...</p>
+}
