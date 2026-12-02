@@ -1,0 +1,741 @@
+{
+  "$schema": "http://cyclonedx.org/schema/bom-1.7.schema.json",
+  "bomFormat": "CycloneDX",
+  "specVersion": "1.7",
+  "version": 1,
+  "serialNumber": "urn:uuid:eceab815-7682-4768-9ce1-25a9d4ab2287",
+  "metadata": {
+    "timestamp": "2026-12-02T07:51:05.906Z",
+    "tools": {
+      "components": [
+        {
+          "type": "application",
+          "name": "npm",
+          "version": "11.19.0"
+        },
+        {
+          "type": "application",
+          "name": "cyclonedx-npm",
+          "group": "@cyclonedx",
+          "version": "7.0.1",
+          "author": "Jan Kowalleck",
+          "description": "Create CycloneDX Software Bill of Materials (SBOM) from NPM projects.",
+          "licenses": [
+            {
+              "license": {
+                "id": "Apache-2.0"
+              }
+            }
+          ],
+          "externalReferences": [
+            {
+              "url": "git+https://github.com/CycloneDX/cyclonedx-node-npm.git",
+              "type": "vcs",
+              "comment": "as detected from PackageJson property \"repository.url\""
+            },
+            {
+              "url": "https://github.com/CycloneDX/cyclonedx-node-npm#readme",
+              "type": "website",
+              "comment": "as detected from PackageJson property \"homepage\""
+            },
+            {
+              "url": "https://github.com/CycloneDX/cyclonedx-node-npm/issues",
+              "type": "issue-tracker",
+              "comment": "as detected from PackageJson property \"bugs.url\""
+            }
+          ],
+          "properties": [
+            {
+              "name": "cdx:npm:package:constraint:engine:node",
+              "value": ">=20.18.0"
+            },
+            {
+              "name": "cdx:npm:package:constraint:engine:npm",
+              "value": ">=9"
+            }
+          ]
+        },
+        {
+          "type": "library",
+          "name": "cyclonedx-library",
+          "group": "@cyclonedx",
+          "version": "10.5.1",
+          "author": "Jan Kowalleck",
+          "description": "Core functionality of CycloneDX for JavaScript (Node.js or WebBrowser).",
+          "licenses": [
+            {
+              "license": {
+                "id": "Apache-2.0"
+              }
+            }
+          ],
+          "externalReferences": [
+            {
+              "url": "git+https://github.com/CycloneDX/cyclonedx-javascript-library.git",
+              "type": "vcs",
+              "comment": "as detected from PackageJson property \"repository.url\""
+            },
+            {
+              "url": "https://github.com/CycloneDX/cyclonedx-javascript-library#readme",
+              "type": "website",
+              "comment": "as detected from PackageJson property \"homepage\""
+            },
+            {
+              "url": "https://github.com/CycloneDX/cyclonedx-javascript-library/issues",
+              "type": "issue-tracker",
+              "comment": "as detected from PackageJson property \"bugs.url\""
+            }
+          ],
+          "properties": [
+            {
+              "name": "cdx:npm:package:constraint:engine:node",
+              "value": ">=20.18.0"
+            }
+          ]
+        }
+      ]
+    },
+    "component": {
+      "type": "application",
+      "name": "films-app",
+      "version": "0.0.0",
+      "bom-ref": "films-app@0.0.0",
+      "purl": "pkg:npm/films-app@0.0.0",
+      "properties": [
+        {
+          "name": "cdx:npm:package:private",
+          "value": "true"
+        },
+        {
+          "name": "cdx:npm:package:path",
+          "value": ""
+        }
+      ]
+    }
+  },
+  "components": [
+    {
+      "type": "library",
+      "name": "common",
+      "group": "@angular",
+      "version": "22.2.1",
+      "bom-ref": "films-app@0.0.0|@angular/common@22.2.1",
+      "author": "angular",
+      "description": "Angular - commonly needed directives and services",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT",
+            "acknowledgement": "declared"
+          }
+        }
+      ],
+      "purl": "pkg:npm/%40angular/common@22.2.1",
+      "externalReferences": [
+        {
+          "url": "git+https://github.com/angular/angular.git#packages/common",
+          "type": "vcs",
+          "comment": "as detected from PackageJson property \"repository.url\" and \"repository.directory\""
+        },
+        {
+          "url": "https://github.com/angular/angular#readme",
+          "type": "website",
+          "comment": "as detected from PackageJson property \"homepage\""
+        },
+        {
+          "url": "https://github.com/angular/angular/issues",
+          "type": "issue-tracker",
+          "comment": "as detected from PackageJson property \"bugs.url\""
+        },
+        {
+          "url": "https://registry.npmjs.org/@angular/common/-/common-22.2.1.tgz",
+          "type": "distribution",
+          "hashes": [
+            {
+              "alg": "SHA-512",
+              "content": "3aa047dc46388bc7b73ef9d80ee8191a2a52b351d6b3666baa80a59dd2ad1434bd99050b492b8ba318c6f6717527f73ec94aa1bb26651e3917592d27df6a447f"
+            }
+          ],
+          "comment": "as detected from npm-ls property \"resolved\" and property \"integrity\""
+        }
+      ],
+      "properties": [
+        {
+          "name": "cdx:npm:package:constraint:engine:node",
+          "value": "^22.22.3 || ^24.15.0 || >=26.0.0"
+        },
+        {
+          "name": "cdx:npm:package:path",
+          "value": "node_modules/@angular/common"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "compiler",
+      "group": "@angular",
+      "version": "22.2.1",
+      "bom-ref": "films-app@0.0.0|@angular/compiler@22.2.1",
+      "author": "angular",
+      "description": "Angular - the compiler library",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT",
+            "acknowledgement": "declared"
+          }
+        }
+      ],
+      "purl": "pkg:npm/%40angular/compiler@22.2.1",
+      "externalReferences": [
+        {
+          "url": "git+https://github.com/angular/angular.git#packages/compiler",
+          "type": "vcs",
+          "comment": "as detected from PackageJson property \"repository.url\" and \"repository.directory\""
+        },
+        {
+          "url": "https://github.com/angular/angular#readme",
+          "type": "website",
+          "comment": "as detected from PackageJson property \"homepage\""
+        },
+        {
+          "url": "https://github.com/angular/angular/issues",
+          "type": "issue-tracker",
+          "comment": "as detected from PackageJson property \"bugs.url\""
+        },
+        {
+          "url": "https://registry.npmjs.org/@angular/compiler/-/compiler-22.2.1.tgz",
+          "type": "distribution",
+          "hashes": [
+            {
+              "alg": "SHA-512",
+              "content": "2914b3d1cfd3e5e12215af85d65f4ea6901e6c98fda53f2453702b04c971477bffbf386909fb90b05550e311050bb7449b7cd921dbfd0122803faa1c342e03fd"
+            }
+          ],
+          "comment": "as detected from npm-ls property \"resolved\" and property \"integrity\""
+        }
+      ],
+      "properties": [
+        {
+          "name": "cdx:npm:package:constraint:engine:node",
+          "value": "^22.22.3 || ^24.15.0 || >=26.0.0"
+        },
+        {
+          "name": "cdx:npm:package:path",
+          "value": "node_modules/@angular/compiler"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "core",
+      "group": "@angular",
+      "version": "22.2.1",
+      "bom-ref": "films-app@0.0.0|@angular/core@22.2.1",
+      "author": "angular",
+      "description": "Angular - the core framework",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT",
+            "acknowledgement": "declared"
+          }
+        }
+      ],
+      "purl": "pkg:npm/%40angular/core@22.2.1",
+      "externalReferences": [
+        {
+          "url": "git+https://github.com/angular/angular.git#packages/core",
+          "type": "vcs",
+          "comment": "as detected from PackageJson property \"repository.url\" and \"repository.directory\""
+        },
+        {
+          "url": "https://github.com/angular/angular#readme",
+          "type": "website",
+          "comment": "as detected from PackageJson property \"homepage\""
+        },
+        {
+          "url": "https://github.com/angular/angular/issues",
+          "type": "issue-tracker",
+          "comment": "as detected from PackageJson property \"bugs.url\""
+        },
+        {
+          "url": "https://registry.npmjs.org/@angular/core/-/core-22.2.1.tgz",
+          "type": "distribution",
+          "hashes": [
+            {
+              "alg": "SHA-512",
+              "content": "6bc5a561346268c3f3d4abcb139c63796acbc9952e417f1b87a024ef36a351c8bd896b1351079fb1c8634b03f558a9629f72613375e39ac4c40f266f48b21f46"
+            }
+          ],
+          "comment": "as detected from npm-ls property \"resolved\" and property \"integrity\""
+        }
+      ],
+      "properties": [
+        {
+          "name": "cdx:npm:package:constraint:engine:node",
+          "value": "^22.22.3 || ^24.15.0 || >=26.0.0"
+        },
+        {
+          "name": "cdx:npm:package:path",
+          "value": "node_modules/@angular/core"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "forms",
+      "group": "@angular",
+      "version": "22.2.1",
+      "bom-ref": "films-app@0.0.0|@angular/forms@22.2.1",
+      "author": "angular",
+      "description": "Angular - directives and services for creating forms",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT",
+            "acknowledgement": "declared"
+          }
+        }
+      ],
+      "purl": "pkg:npm/%40angular/forms@22.2.1",
+      "externalReferences": [
+        {
+          "url": "git+https://github.com/angular/angular.git#packages/forms",
+          "type": "vcs",
+          "comment": "as detected from PackageJson property \"repository.url\" and \"repository.directory\""
+        },
+        {
+          "url": "https://github.com/angular/angular#readme",
+          "type": "website",
+          "comment": "as detected from PackageJson property \"homepage\""
+        },
+        {
+          "url": "https://github.com/angular/angular/issues",
+          "type": "issue-tracker",
+          "comment": "as detected from PackageJson property \"bugs.url\""
+        },
+        {
+          "url": "https://registry.npmjs.org/@angular/forms/-/forms-22.2.1.tgz",
+          "type": "distribution",
+          "hashes": [
+            {
+              "alg": "SHA-512",
+              "content": "c4733e3e1aef60327e79d3f187a3d686413df6d5d66ec31cc5d5c2585e907320725fe6ec5b6ad594d67b76e98eb1495ef4c61af188f495914009459bc05c3ee3"
+            }
+          ],
+          "comment": "as detected from npm-ls property \"resolved\" and property \"integrity\""
+        }
+      ],
+      "properties": [
+        {
+          "name": "cdx:npm:package:constraint:engine:node",
+          "value": "^22.22.3 || ^24.15.0 || >=26.0.0"
+        },
+        {
+          "name": "cdx:npm:package:path",
+          "value": "node_modules/@angular/forms"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "platform-browser",
+      "group": "@angular",
+      "version": "22.2.1",
+      "bom-ref": "films-app@0.0.0|@angular/platform-browser@22.2.1",
+      "author": "angular",
+      "description": "Angular - library for using Angular in a web browser",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT",
+            "acknowledgement": "declared"
+          }
+        }
+      ],
+      "purl": "pkg:npm/%40angular/platform-browser@22.2.1",
+      "externalReferences": [
+        {
+          "url": "git+https://github.com/angular/angular.git#packages/platform-browser",
+          "type": "vcs",
+          "comment": "as detected from PackageJson property \"repository.url\" and \"repository.directory\""
+        },
+        {
+          "url": "https://github.com/angular/angular#readme",
+          "type": "website",
+          "comment": "as detected from PackageJson property \"homepage\""
+        },
+        {
+          "url": "https://github.com/angular/angular/issues",
+          "type": "issue-tracker",
+          "comment": "as detected from PackageJson property \"bugs.url\""
+        },
+        {
+          "url": "https://registry.npmjs.org/@angular/platform-browser/-/platform-browser-22.2.1.tgz",
+          "type": "distribution",
+          "hashes": [
+            {
+              "alg": "SHA-512",
+              "content": "290de882e7a6692ab234fd34caa12f3e8b98ecd0b82e38bee92f327e36966946634ad87f19c92978ffc5a3d1ed32a774e32e8c67a9446f685b42d4ea15c49d11"
+            }
+          ],
+          "comment": "as detected from npm-ls property \"resolved\" and property \"integrity\""
+        }
+      ],
+      "properties": [
+        {
+          "name": "cdx:npm:package:constraint:engine:node",
+          "value": "^22.22.3 || ^24.15.0 || >=26.0.0"
+        },
+        {
+          "name": "cdx:npm:package:path",
+          "value": "node_modules/@angular/platform-browser"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "router",
+      "group": "@angular",
+      "version": "22.2.1",
+      "bom-ref": "films-app@0.0.0|@angular/router@22.2.1",
+      "author": "angular",
+      "description": "Angular - the routing library",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT",
+            "acknowledgement": "declared"
+          }
+        }
+      ],
+      "purl": "pkg:npm/%40angular/router@22.2.1",
+      "externalReferences": [
+        {
+          "url": "git+https://github.com/angular/angular.git#packages/router",
+          "type": "vcs",
+          "comment": "as detected from PackageJson property \"repository.url\" and \"repository.directory\""
+        },
+        {
+          "url": "https://github.com/angular/angular/tree/main/packages/router",
+          "type": "website",
+          "comment": "as detected from PackageJson property \"homepage\""
+        },
+        {
+          "url": "https://github.com/angular/angular/issues",
+          "type": "issue-tracker",
+          "comment": "as detected from PackageJson property \"bugs.url\""
+        },
+        {
+          "url": "https://registry.npmjs.org/@angular/router/-/router-22.2.1.tgz",
+          "type": "distribution",
+          "hashes": [
+            {
+              "alg": "SHA-512",
+              "content": "1c97c9e32035ce729df5816d6c33897ca983d76c743e14bb2e499875694946ed96910651055add18a7666ef57952faea0919655562a9cf0d5321924cebdae573"
+            }
+          ],
+          "comment": "as detected from npm-ls property \"resolved\" and property \"integrity\""
+        }
+      ],
+      "properties": [
+        {
+          "name": "cdx:npm:package:constraint:engine:node",
+          "value": "^22.22.3 || ^24.15.0 || >=26.0.0"
+        },
+        {
+          "name": "cdx:npm:package:path",
+          "value": "node_modules/@angular/router"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "rxjs",
+      "version": "7.8.2",
+      "bom-ref": "films-app@0.0.0|rxjs@7.8.2",
+      "author": "Ben Lesh",
+      "description": "Reactive Extensions for modern JavaScript",
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0",
+            "acknowledgement": "declared"
+          }
+        }
+      ],
+      "purl": "pkg:npm/rxjs@7.8.2",
+      "externalReferences": [
+        {
+          "url": "git+https://github.com/reactivex/rxjs.git",
+          "type": "vcs",
+          "comment": "as detected from PackageJson property \"repository.url\""
+        },
+        {
+          "url": "https://rxjs.dev",
+          "type": "website",
+          "comment": "as detected from PackageJson property \"homepage\""
+        },
+        {
+          "url": "https://github.com/ReactiveX/RxJS/issues",
+          "type": "issue-tracker",
+          "comment": "as detected from PackageJson property \"bugs.url\""
+        },
+        {
+          "url": "https://registry.npmjs.org/rxjs/-/rxjs-7.8.2.tgz",
+          "type": "distribution",
+          "hashes": [
+            {
+              "alg": "SHA-512",
+              "content": "76129ff74dd4fcf41963a6e834db4019d59b1bce5601b8d3ff5c58a19202ec5018d3259aa4e05056c56b0e5e7c5bcebffded55a4c341b5157831a5df74cc9214"
+            }
+          ],
+          "comment": "as detected from npm-ls property \"resolved\" and property \"integrity\""
+        }
+      ],
+      "properties": [
+        {
+          "name": "cdx:npm:package:path",
+          "value": "node_modules/rxjs"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "tslib",
+      "version": "2.8.1",
+      "bom-ref": "films-app@0.0.0|tslib@2.8.1",
+      "author": "Microsoft Corp.",
+      "description": "Runtime library for TypeScript helper functions",
+      "licenses": [
+        {
+          "license": {
+            "id": "0BSD",
+            "acknowledgement": "declared"
+          }
+        }
+      ],
+      "purl": "pkg:npm/tslib@2.8.1",
+      "externalReferences": [
+        {
+          "url": "git+https://github.com/Microsoft/tslib.git",
+          "type": "vcs",
+          "comment": "as detected from PackageJson property \"repository.url\""
+        },
+        {
+          "url": "https://www.typescriptlang.org/",
+          "type": "website",
+          "comment": "as detected from PackageJson property \"homepage\""
+        },
+        {
+          "url": "https://github.com/Microsoft/TypeScript/issues",
+          "type": "issue-tracker",
+          "comment": "as detected from PackageJson property \"bugs.url\""
+        },
+        {
+          "url": "https://registry.npmjs.org/tslib/-/tslib-2.8.1.tgz",
+          "type": "distribution",
+          "hashes": [
+            {
+              "alg": "SHA-512",
+              "content": "a0916ef781d06fe29576e49440bef09e99aa9df98bb0e03f9c087a6fa107d30084a0ad3f98f79753a737c0a0d5f373243ae1cf447b525ca294f7d2016b34bfdb"
+            }
+          ],
+          "comment": "as detected from npm-ls property \"resolved\" and property \"integrity\""
+        }
+      ],
+      "properties": [
+        {
+          "name": "cdx:npm:package:path",
+          "value": "node_modules/tslib"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "spec",
+      "group": "@standard-schema",
+      "version": "1.1.0",
+      "bom-ref": "films-app@0.0.0|@standard-schema/spec@1.1.0",
+      "author": "Colin McDonnell",
+      "description": "A family of specs for interoperable TypeScript",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT",
+            "acknowledgement": "declared"
+          }
+        }
+      ],
+      "purl": "pkg:npm/%40standard-schema/spec@1.1.0",
+      "externalReferences": [
+        {
+          "url": "git+https://github.com/standard-schema/standard-schema.git",
+          "type": "vcs",
+          "comment": "as detected from PackageJson property \"repository.url\""
+        },
+        {
+          "url": "https://standardschema.dev",
+          "type": "website",
+          "comment": "as detected from PackageJson property \"homepage\""
+        },
+        {
+          "url": "https://github.com/standard-schema/standard-schema/issues",
+          "type": "issue-tracker",
+          "comment": "as detected from PackageJson property \"bugs.url\""
+        },
+        {
+          "url": "https://registry.npmjs.org/@standard-schema/spec/-/spec-1.1.0.tgz",
+          "type": "distribution",
+          "hashes": [
+            {
+              "alg": "SHA-512",
+              "content": "976685cb98c02e19e21b91e0aab0fa8d72e2feb516acabea37fa89c7aca826c80a85b95577e8aaa94e110976af9bf8cf8adc83a394c2bca327a632a73ab8b2d3"
+            }
+          ],
+          "comment": "as detected from npm-ls property \"resolved\" and property \"integrity\""
+        }
+      ],
+      "properties": [
+        {
+          "name": "cdx:npm:package:path",
+          "value": "node_modules/@standard-schema/spec"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "zod",
+      "version": "4.6.5",
+      "bom-ref": "films-app@0.0.0|zod@4.6.5",
+      "author": "Colin McDonnell",
+      "description": "TypeScript-first schema declaration and validation library with static type inference",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT",
+            "acknowledgement": "declared"
+          }
+        }
+      ],
+      "purl": "pkg:npm/zod@4.6.5",
+      "externalReferences": [
+        {
+          "url": "git+https://github.com/colinhacks/zod.git",
+          "type": "vcs",
+          "comment": "as detected from PackageJson property \"repository.url\""
+        },
+        {
+          "url": "https://zod.dev",
+          "type": "website",
+          "comment": "as detected from PackageJson property \"homepage\""
+        },
+        {
+          "url": "https://github.com/colinhacks/zod/issues",
+          "type": "issue-tracker",
+          "comment": "as detected from PackageJson property \"bugs.url\""
+        },
+        {
+          "url": "https://registry.npmjs.org/zod/-/zod-4.6.5.tgz",
+          "type": "distribution",
+          "hashes": [
+            {
+              "alg": "SHA-512",
+              "content": "bf997f6855d941e6a2e1ac0b6cea52a0779c13d52232b9dfc7be6d1172e33689d754047143998e7a2a538d1394721b3350d0aa9c4fa1a8032e8d1b111ecbadd9"
+            }
+          ],
+          "comment": "as detected from npm-ls property \"resolved\" and property \"integrity\""
+        }
+      ],
+      "properties": [
+        {
+          "name": "cdx:npm:package:path",
+          "value": "node_modules/zod"
+        }
+      ]
+    }
+  ],
+  "dependencies": [
+    {
+      "ref": "films-app@0.0.0",
+      "dependsOn": [
+        "films-app@0.0.0|@angular/common@22.2.1",
+        "films-app@0.0.0|@angular/compiler@22.2.1",
+        "films-app@0.0.0|@angular/core@22.2.1",
+        "films-app@0.0.0|@angular/forms@22.2.1",
+        "films-app@0.0.0|@angular/platform-browser@22.2.1",
+        "films-app@0.0.0|@angular/router@22.2.1",
+        "films-app@0.0.0|rxjs@7.8.2",
+        "films-app@0.0.0|tslib@2.8.1"
+      ]
+    },
+    {
+      "ref": "films-app@0.0.0|@angular/common@22.2.1",
+      "dependsOn": [
+        "films-app@0.0.0|@angular/core@22.2.1",
+        "films-app@0.0.0|rxjs@7.8.2",
+        "films-app@0.0.0|tslib@2.8.1"
+      ]
+    },
+    {
+      "ref": "films-app@0.0.0|@angular/compiler@22.2.1",
+      "dependsOn": [
+        "films-app@0.0.0|tslib@2.8.1"
+      ]
+    },
+    {
+      "ref": "films-app@0.0.0|@angular/core@22.2.1",
+      "dependsOn": [
+        "films-app@0.0.0|@angular/compiler@22.2.1",
+        "films-app@0.0.0|rxjs@7.8.2",
+        "films-app@0.0.0|tslib@2.8.1"
+      ]
+    },
+    {
+      "ref": "films-app@0.0.0|@angular/forms@22.2.1",
+      "dependsOn": [
+        "films-app@0.0.0|@angular/common@22.2.1",
+        "films-app@0.0.0|@angular/core@22.2.1",
+        "films-app@0.0.0|@angular/platform-browser@22.2.1",
+        "films-app@0.0.0|@standard-schema/spec@1.1.0",
+        "films-app@0.0.0|rxjs@7.8.2",
+        "films-app@0.0.0|tslib@2.8.1",
+        "films-app@0.0.0|zod@4.6.5"
+      ]
+    },
+    {
+      "ref": "films-app@0.0.0|@angular/platform-browser@22.2.1",
+      "dependsOn": [
+        "films-app@0.0.0|@angular/common@22.2.1",
+        "films-app@0.0.0|@angular/core@22.2.1",
+        "films-app@0.0.0|tslib@2.8.1"
+      ]
+    },
+    {
+      "ref": "films-app@0.0.0|@angular/router@22.2.1",
+      "dependsOn": [
+        "films-app@0.0.0|@angular/common@22.2.1",
+        "films-app@0.0.0|@angular/core@22.2.1",
+        "films-app@0.0.0|@angular/platform-browser@22.2.1",
+        "films-app@0.0.0|rxjs@7.8.2",
+        "films-app@0.0.0|tslib@2.8.1"
+      ]
+    },
+    {
+      "ref": "films-app@0.0.0|rxjs@7.8.2",
+      "dependsOn": [
+        "films-app@0.0.0|tslib@2.8.1"
+      ]
+    },
+    {
+      "ref": "films-app@0.0.0|tslib@2.8.1"
+    },
+    {
+      "ref": "films-app@0.0.0|@standard-schema/spec@1.1.0"
+    },
+    {
+      "ref": "films-app@0.0.0|zod@4.6.5"
+    }
+  ]
+}
