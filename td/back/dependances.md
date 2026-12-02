@@ -61,3 +61,31 @@ la machine du développeur ou la chaîne de build (attaque "supply chain").
 | Total réel | 114 | 267 |
 | Directes | 5 | 15 |
 | En production | ~105 (presque tout part dans le .jar, sauf les libs de test) | 10 |
+
+## Réflexion : une dépendance qui évite 15 lignes de code est-elle forcément une bonne idée ?
+
+Non, pas forcément.
+
+**Le coût caché** : une dépendance en entraîne d'autres. Dans notre appli :
+- Back : 5 dépendances déclarées → 114 bibliothèques embarquées
+- Front : 15 dépendances déclarées → 267 paquets, dont un serveur MCP pour IA jamais demandé
+
+Chaque dépendance ajoute :
+- de la surface d'attaque (ex. Log4Shell en 2021, présente via des transitives)
+- de la maintenance (mises à jour, doublons de versions comme vite x2)
+- du poids à télécharger (cf. séance 3 : 40 s de chargement en réseau lent)
+
+**Exemple célèbre : left-pad (2016)** : un paquet npm de 11 lignes retiré par son auteur
+a cassé des milliers de projets du jour au lendemain.
+
+**Mais parfois c'est la bonne idée** : pour la cryptographie, la sécurité ou les dates,
+une bibliothèque reconnue et maintenue est plus sûre que 15 lignes « maison ».
+
+**Avant d'ajouter une dépendance, se demander** :
+1. Combien de dépendances transitives elle amène ?
+2. Est-elle maintenue activement, et par qui ?
+3. Puis-je écrire simplement ce code moi-même ?
+
+**Conclusion** : chaque dépendance crée une dépendance de maintenance.
+Le SBOM (CycloneDX) permet de savoir ce qu'on embarque vraiment et de réagir vite
+quand une faille est publiée.
