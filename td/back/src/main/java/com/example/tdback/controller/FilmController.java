@@ -47,8 +47,11 @@ public ResponseEntity<FilmDetailDto> getFilmById(@PathVariable Long id){
     return ResponseEntity.ok(filmService.getFilmDetail(id));
 }
 
- @PostMapping
+@PostMapping
 public ResponseEntity<FilmDto> createFilm(@RequestBody FilmCreationDto creationDto){
+    if (creationDto.titre() == null || creationDto.titre().isBlank()) {
+        return ResponseEntity.badRequest().build();
+    }
     FilmDto created = filmService.createFilm(creationDto);
     URI location = URI.create("/films/" + created.id());
     return ResponseEntity.created(location).body(created);
